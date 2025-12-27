@@ -18,7 +18,7 @@ _**Please note that most of the interface controls has short description text te
 
 
 ### Status
-This section contains information on the current system status (specifically heat generator and controller errors) as well as outdoor and zone(s) / domestic hot water temperatures plus working mode of each zone / the whole system. From this page you can navigate to the specific sub-pages / other pages to view / change required system parameters or parameters of the specific zone.
+This section contains information on the current system status (specifically heat generator and controller errors) as well as outdoor and zone(s) / domestic hot water temperatures plus working mode of each zone / the whole system. From this page you can navigate to the specific sub-pages / other pages to view / change associated system parameters or parameters of the specific zone.
 
 ![status_page](https://github.com/user-attachments/assets/463f8af1-204c-4d8c-b01c-bddc5735a521)
 
