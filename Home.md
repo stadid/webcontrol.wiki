@@ -3,9 +3,9 @@
 **Welcome to the Webcontrol wiki!**  
 Here you will know what is Webcontrol and how you can install and use it. 
 
-So, let's start with the basics. 
+So, let's start with the basics. If you are reading this text it means you are interested in the remote control of the Vaillant heating systems, so we can assume that you have at least some knowledge on the subject. 
 
 
 
 Webcontrol is the easy to use self-hosted standalone solution built on top of ebusd to replace Vaillant remote control system (Internet gateway + MultiMATIC, SensoAPP, MyVaillant, etc.).  
-If you are reading this page it means you are interested in the remote control of the Vaillant heating systems.
+
