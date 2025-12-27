@@ -1,7 +1,7 @@
 Webcontrol interface consists of the four main sections grouped by the functions present on each page.
 Each section has the top level page which links to the sub-pages inside current section or other sections.
 
-Current section name present on top of the interface window and also acts as an active link - clicking on it will bring you to the top-level page of the corresponding section.
+Current section name present on top of the interface window and also acts as an active link - if you are on a sub-page inside section clicking on it will bring you to the top-level page of the corresponding section.
 
 <img width="427" height="194" alt="Webcontrol menu showing main interface pages" src="https://github.com/user-attachments/assets/2e8d1e16-1d08-4738-b6b6-ed2a3f65a4b6" />
 
