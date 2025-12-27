@@ -19,7 +19,7 @@ This section contains information on the current system status (specifically hea
 
 
 ### Parameters
-This sections shows "internal" system parameters, which are interesting mostly for advanced users, such as system pressure, each heat generator state and temperatures, each circuit settings and current status, circuit temperatures as well as various pumps / 3-way valves status. The number of the circuits shown depends on what circuits are chosen to show in the Webcontrol settings.
+This sections shows "internal" system parameters, which are interesting mostly for advanced users. Those parameters are system pressure, each heat generator state and temperatures, each circuit settings and current status, circuit temperatures as well as various pumps / 3-way valves status. The number of the circuits shown depends on what circuits are chosen to show in the Webcontrol settings.
 
 In addition to the above user can add up to 10 parameters he wants to display on the page. Those parameters can be chosen for the list of the available parameters for the controller and primary heat generator. Each parameter name /position is customizable so you can name it any way you like and choose any order in which those parameters will be displayed.
   
