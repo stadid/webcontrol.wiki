@@ -41,7 +41,7 @@ Also you can make "Parameters" page as the default instead of the "Status" page 
 
 
 ### Controller
-Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on what zone(s) are enabled in the Webcontrol settings.
+Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on what zone(s) and features are enabled in the Webcontrol settings.
 
 ![controller_page](https://github.com/user-attachments/assets/5e676e64-53ac-4c37-8d68-78fcd45bf662)
 
