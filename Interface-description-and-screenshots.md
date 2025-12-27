@@ -13,3 +13,9 @@ _Webcontrol main menu_
 This section contains information on the current system status (heat generator and controller errors) as well as outdoor and zone(s) / domestic hot water temperatures plus working mode of each zone / the whole system. From this page you can navigate to the specific sub-pages / other pages to view / change required system parameters or parameters of the specific zone.
 
 ![status_page](https://github.com/user-attachments/assets/463f8af1-204c-4d8c-b01c-bddc5735a521)
+
+### Controller
+Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on the what zone(s) are enabled in the Webcontrol settings.
+
+![controller_page](https://github.com/user-attachments/assets/5e676e64-53ac-4c37-8d68-78fcd45bf662)
+
