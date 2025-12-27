@@ -12,19 +12,30 @@ _Webcontrol main menu_
 
 _**Please note that most of the interface controls has short description text telling what it changes to help familiarize user with what he is changing. At least basic understanding of Vaillant terminology / how Vaillant controllers working IS REQUIRED! See interface screenshots below for details.**_
 
+
+
+***
+
+
 ### Status
 This section contains information on the current system status (specifically heat generator and controller errors) as well as outdoor and zone(s) / domestic hot water temperatures plus working mode of each zone / the whole system. From this page you can navigate to the specific sub-pages / other pages to view / change required system parameters or parameters of the specific zone.
 
 ![status_page](https://github.com/user-attachments/assets/463f8af1-204c-4d8c-b01c-bddc5735a521)
 
 
+***
+
+
 ### Parameters
 This sections shows "internal" system parameters, which are interesting mostly for advanced users. Those parameters are system pressure, each heat generator state and temperatures, each circuit settings and current status, circuit temperatures as well as various pumps / 3-way valves status. The number of the circuits shown depends on what circuits are chosen to show in the Webcontrol settings.
 
-In addition to the above user can add up to 10 parameters he wants to display on the page. Those parameters can be chosen for the list of the available parameters for the controller and primary heat generator. Each parameter name /position is customizable so you can name it any way you like and choose any order in which those parameters will be displayed.
+In addition to the above user can add up to 10 parameters of his choice, that would be displayed on the page. Those parameters can be chosen for the list of the available parameters for the controller and primary heat generator. Each parameter name /position is customizable so you can name it any way you like and choose any order in which those parameters will be displayed.
 
 ![Parameters_page](https://github.com/user-attachments/assets/7f66c6da-dd98-487e-a477-0b1213998fe4)
 
+
+
+***
 
 
 ### Controller
