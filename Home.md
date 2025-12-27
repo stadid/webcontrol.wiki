@@ -1,3 +1,5 @@
+![Webcontrol](https://github.com/user-attachments/assets/de410b81-bd9a-4497-922d-83acac78d8c1)
+
 **Welcome to the Webcontrol wiki!**  
 Here you will know what is Webcontrol and how you can install and use it. 
 
