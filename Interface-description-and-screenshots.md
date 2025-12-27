@@ -5,7 +5,6 @@ Current section name present on top of the interface window and also acts as an 
 
 ![webcontrol_menu](https://github.com/user-attachments/assets/d0dd7313-6d62-4e93-9a0a-0aea34b26906)
 
-_Webcontrol main menu_
 
 
 ## Main interface sections
