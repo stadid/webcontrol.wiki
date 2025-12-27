@@ -8,7 +8,7 @@ _Let's start with the basics. If you are reading this text you are interested in
  
 _If we oversimplify things **there are two choices available:**_
  
-* **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. Cloud based solution, easy to setup with sufficient functionality to manage your system. Requires minimum knowledge level from the user. 
+* **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
 
 * **various ebusd integrations** the most popular of which is **Home Assistant** which allows experienced users to manage their systems by directly reading and writing various regulator parameters. Not suitable for average user as it requires deep knowledge on how Vaillant systems work, how to configure ebusd and several other technically extensive skills.   
 
