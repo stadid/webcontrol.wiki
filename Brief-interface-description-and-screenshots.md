@@ -39,7 +39,18 @@ In addition to the above user can add up to 10 parameters of his choice, that wo
 
 
 ### Controller
-Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on the what zone(s) are enabled in the Webcontrol settings.
+Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on what zone(s) are enabled in the Webcontrol settings.
 
 ![controller_page](https://github.com/user-attachments/assets/5e676e64-53ac-4c37-8d68-78fcd45bf662)
+
+
+***
+
+
+### Settings
+Contains all Webcontrol settings grouped by performed function.
+Screenshot below is quite self-explanatory. Just read corresponding text for each menu item.
+
+<img width="433" height="2185" alt="Webcontrol settings page" src="https://github.com/user-attachments/assets/e8c06087-41c1-4534-a0ea-9c6420f32e35" />
+
 
