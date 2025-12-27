@@ -23,7 +23,8 @@ This sections shows "internal" system parameters, which are interesting mostly f
 
 In addition to the above user can add up to 10 parameters he wants to display on the page. Those parameters can be chosen for the list of the available parameters for the controller and primary heat generator. Each parameter name /position is customizable so you can name it any way you like and choose any order in which those parameters will be displayed.
 
-<img width="433" height="1433" alt="Parameters section" src="https://github.com/user-attachments/assets/f18e6edd-ab6f-4f59-b908-6633e2fe5ea5" />
+![Parameters_page](https://github.com/user-attachments/assets/7f66c6da-dd98-487e-a477-0b1213998fe4)
+
 
 
 ### Controller
