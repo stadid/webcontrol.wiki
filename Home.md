@@ -10,7 +10,10 @@ _If we oversimplify things **there are two choices available:**_
  
 * **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
 
-* **various ebusd integrations** the most popular of which is integration with **Home Assistant** which allows experienced users to manage their systems by directly reading and writing various system parameters. Not suitable for average user as it requires deep knowledge on how Vaillant systems work, how to configure ebusd and several other technically extensive skills.   
+* **various ebusd integrations** the most popular of which is integration with **Home Assistant** which allows experienced users to manage their systems by directly reading and writing various system parameters. **Not suitable for average user** as it requires deep knowledge on how Vaillant systems work, how to configure ebusd and several other technically extensive skills.   
 
+
+**And now there is a third solution - Webcontrol.**  
 Webcontrol is the easy to use self-hosted standalone solution built on top of ebusd to replace Vaillant remote control system (Internet gateway + MultiMATIC, SensoAPP, MyVaillant, etc.).  
+Webcontrol stands somewhere in the middle of the above two solutions as it tries to simplify as much as possible installation and setup procedures. Do not requires from user any knowledge of ebusd and how to configure devices connected to ebus. It   
 
