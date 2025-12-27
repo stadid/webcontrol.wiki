@@ -3,7 +3,8 @@
 **Welcome to the Webcontrol Wiki!**  
 Here you will know what is Webcontrol, what is required to run it, and how you can install and use it. 
 
-So, let's start with the basics. If you are reading this text it means you are interested in the remote control of the Vaillant heating systems, so we can assume that you have at least some knowledge on the subject. 
+So, let's start with the basics. If you are reading this text it means you are interested in the remote control of the Vaillant heating systems, so it could be assumed that you have at least some knowledge on the subject. If we oversimplify things there are two choices available:  
+* **manufacturer solution** which includes internet gateway VR9XX series and mobile app to be installed on your phone/tablet. 
 
 
 
