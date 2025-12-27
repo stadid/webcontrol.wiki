@@ -16,5 +16,5 @@ _If we oversimplify things **there are two choices available:**_
 **And now there is a third solution - Webcontrol.**  
 Webcontrol is the easy to use self-hosted standalone solution built on top of ebusd to replace Vaillant remote control system (Internet gateway + MultiMATIC, SensoAPP, MyVaillant, etc.). 
   
-Webcontrol stands somewhere in the middle of the above two solutions as it tries to simplify as much as possible installation and setup procedures. Do not requires from user any knowledge of ebusd and how to configure devices connected to ebus. It   
+Webcontrol positions itself somewhere in the middle of the above two solutions, as it tries to simplify as much as possible installation and setup procedures, trying to provide to the end user comprehensive friendly interface. Webcontrol does not require from user any knowledge of ebusd or how to configure devices connected to ebus. Automatic installation process. The whole setup process is as simple as just clicking several checkboxes.  
 
