@@ -31,6 +31,8 @@ This sections shows "internal" system parameters, which are interesting mostly f
 
 In addition to the above user can add up to 10 parameters of his choice, that would be displayed on the page. Those parameters can be chosen from the list of the available parameters for the controller and primary heat generator. Each parameter name /position is customizable so you can name it any way you like and choose any order in which those parameters will be displayed.
 
+Also you can make "Parameters" page as the default instead of the "Status" page which is loaded once you access program web interface. 
+
 ![Parameters_page](https://github.com/user-attachments/assets/7f66c6da-dd98-487e-a477-0b1213998fe4)
 
 
