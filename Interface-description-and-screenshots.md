@@ -3,7 +3,7 @@ Each section has the top level page which links to the sub-pages inside current 
 
 Current section name present on top of the interface window and also acts as an active link - if you are on a sub-page inside section clicking on it will bring you to the top-level page of the corresponding section.
 
-<img width="427" height="194" alt="Webcontrol menu showing main interface pages" src="https://github.com/user-attachments/assets/2e8d1e16-1d08-4738-b6b6-ed2a3f65a4b6" />
+![webcontrol_menu](https://github.com/user-attachments/assets/d0dd7313-6d62-4e93-9a0a-0aea34b26906)
 
 _Webcontrol main menu_
 
