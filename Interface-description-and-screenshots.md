@@ -1,13 +1,14 @@
 Webcontrol interface consists of the four main sections grouped by the functions present on each page.
 Each section has the top level page which links to the sub-pages inside current section or other sections.
 
-
 <img width="427" height="194" alt="Webcontrol menu showing main interface pages" src="https://github.com/user-attachments/assets/2e8d1e16-1d08-4738-b6b6-ed2a3f65a4b6" />
 
 _Webcontrol main menu_
 
 
 ## Main interface sections
+
+_**Please note that most of the interface controls has short description text telling what it changes to help familiarize user with what he is changing. At least basic understanding of Vaillant terminology / how Vaillant controllers working IS REQUIRED! See interface screenshots below for details.**_
 
 ### Status
 This section contains information on the current system status (heat generator and controller errors) as well as outdoor and zone(s) / domestic hot water temperatures plus working mode of each zone / the whole system. From this page you can navigate to the specific sub-pages / other pages to view / change required system parameters or parameters of the specific zone.
