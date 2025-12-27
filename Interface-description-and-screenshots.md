@@ -17,6 +17,13 @@ This section contains information on the current system status (specifically hea
 
 ![status_page](https://github.com/user-attachments/assets/463f8af1-204c-4d8c-b01c-bddc5735a521)
 
+
+### Parameters
+This sections shows "internal" system parameters, which are interesting mostly for advanced users, such as system pressure, each heat generator state and temperatures, each circuit settings and current status, as well as various pumps / 3-way valves status plus circuit temperatures. 
+  
+<img width="433" height="1433" alt="Parameters section" src="https://github.com/user-attachments/assets/f18e6edd-ab6f-4f59-b908-6633e2fe5ea5" />
+
+
 ### Controller
 Contains all available controller settings on one page. Here you can manage global system working modes (like "System off", "Away", etc.) as well as set parameters for each Zone / Domestic Hot Water Circuit. Number of settings present on the page depends on the what zone(s) are enabled in the Webcontrol settings.
 
