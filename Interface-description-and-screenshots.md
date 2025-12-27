@@ -3,6 +3,8 @@ Each section has the top level page which contains links to the sub-pages inside
 
 Current section name located on top of the interface window and also acts as an active link - if you are on a sub-page inside section clicking on it will bring you to the top-level page of the corresponding section.
 
+Clicking controller icon on the top left loads default section (which is "Status").
+
 ![webcontrol_menu](https://github.com/user-attachments/assets/3e932ab9-ad5b-419a-a3d1-0007f7c0b457)
 
 
