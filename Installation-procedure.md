@@ -36,7 +36,11 @@ After Mini-PC boots from usb, Clonezilla menu appears with automatic install ent
 
 
 5. **Finalizing installation**  
-Wait until you'll be prompted to Reboot / Power off / Enter command prompt. Choose **Power off**. If you receive any errors during installation it could be caused by corrupted download file or bad USB flash drive. Try to start installation once again or re-download file and use another USB drive.  
+Wait until you'll be prompted to Reboot / Power off / Enter command prompt. Choose **Power off**. If you receive any errors during installation it could be caused by corrupted download file or bad USB flash drive. Try to start installation once again or re-download file and/or use another USB drive.  
   
  
-    <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>
+    <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>  
+
+6. **Identifying mini-PC IP address**  
+After successful installation remove USB drive / keyboard from mini-PC leaving it connected to monitor/TV. Afterwards connect mini-PC to your LAN by Ethernet cable and switch mini-PC on. Wait until mini-PC loads. IP address received by mini-PC will be displayed on top left of the screen.  
+If you see address 127.0.1.1 it means that your 
