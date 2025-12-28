@@ -21,5 +21,5 @@ Connect Mini-PC to the monitor/TV and keyboard. Insert installation USB you prep
 
     <img width="354" height="123" alt="f7_button" src="https://github.com/user-attachments/assets/051ab2c1-4a9c-425d-8891-4557ba751d3e" />  
 
-    <img arc="https://github.com/user-attachments/assets/55189056-85b6-47bf-b803-b3eeeed98057"/>
+    <img src="https://github.com/user-attachments/assets/55189056-85b6-47bf-b803-b3eeeed98057"/>
 
