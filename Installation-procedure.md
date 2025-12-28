@@ -24,4 +24,8 @@ Connect Mini-PC to the monitor/TV and keyboard. Insert installation USB you prep
     <img src="https://github.com/user-attachments/assets/55189056-85b6-47bf-b803-b3eeeed98057"/>
 
 4. **Installation**  
-After Mini-PC boots CloneZilla menu appears with automatic install entry already selected. You can wait for automatic execution or just press ENTER to start installation procedure immediately. Installation procedure is fully automatic and does not require any user interaction.
+After Mini-PC boots CloneZilla menu appears with automatic install entry already selected. You can wait for automatic execution or press ENTER to start installation procedure immediately. Installation procedure is fully automatic and **does not require any user interaction**. Wait until you'll be prompted to reboot /power off. If you receive any errors it's probably due to corrupted download or bad USB flash drive. Just start from beginning with newly downloaded zip file and USB drive.  
+  
+    <img src="https://github.com/user-attachments/assets/bc4c3da8-40dc-4c59-9046-a09a5e9f926c"/>
+
+    <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>
