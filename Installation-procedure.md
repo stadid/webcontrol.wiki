@@ -8,6 +8,6 @@ Get yourself a USB drive with capacity **over 2Gb** and format it in **FAT32** (
    <img width="176" height="240" alt="usb_root" src="https://github.com/user-attachments/assets/9d4a2a6d-d399-4e7d-80be-dc24f4f3dc75" />
   
 **IMPORTANT NOTICE!**  
-Below instructions and screenshots applies ONLY to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section. If you use another model automatic installation procedure most probably WILL FAIL! In case you are using unsupported model you have to install Webcontrol drive image manually by using Clonezilla menus.  
+Below instructions and screenshots applies ONLY to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section for details. If you use another model automatic installation procedure most probably WILL FAIL! In case you are using unsupported model you have to install Webcontrol drive image manually by using Clonezilla menus.  
   
 3. Connect Mini-PC to the monitor/TV and keyboard.
