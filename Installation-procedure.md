@@ -1,5 +1,5 @@
 1. **Download installation USB zip archive.**  
-Go to https://github.com/stadid/webcontrol/releases and choose most up to date installation USB zip archive version. Once downloaded it's recommended to verify SHA checksum to ensure file integrity.  
+Go to https://github.com/stadid/webcontrol/releases and choose most up to date i**nstallation USB zip archive** version (do not mix with update zip versions!). Once downloaded it's recommended to verify SHA checksum to ensure file integrity.  
   
 
 2. **Prepare installation USB drive**  
