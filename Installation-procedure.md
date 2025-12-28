@@ -29,6 +29,6 @@ After Mini-PC boots CloneZilla menu appears with automatic install entry already
     <img src="https://github.com/user-attachments/assets/bc4c3da8-40dc-4c59-9046-a09a5e9f926c"/>
 
 Wait until you'll be prompted to reboot /power off. If you receive any errors it's probably due to corrupted download or bad USB flash drive. Just start from beginning with newly downloaded zip file and USB drive.  
-  
-    <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>
+  <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>
+
 
