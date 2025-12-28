@@ -9,7 +9,7 @@ Clicking controller icon on the top left loads default section (which is "Status
 
 
 
-## Main interface sections
+## Interface sections
 
 _**Please note that most of the interface controls has short description text telling what it changes to help familiarize user with what he is doing. At least basic understanding of Vaillant terminology / how Vaillant controllers working IS REQUIRED! See interface screenshots below for details.**_
 
