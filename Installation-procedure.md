@@ -12,7 +12,7 @@ Get yourself a USB drive with capacity **over 2Gb** and format it in **FAT32** (
 ***
 
 **IMPORTANT NOTICE!**  
-Below instructions and screenshots applies ONLY to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section for details. If you use another model automatic installation procedure most probably WILL FAIL! In case you are using unsupported mini-PC model you have to install Webcontrol drive image manually by using Clonezilla menus.  
+Below instructions and screenshots applies ONLY to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section for details. If you are using another mini-PC model automatic installation procedure most probably WILL FAIL! In case you are using unsupported mini-PC model you have to install Webcontrol drive image manually by using Clonezilla menus.  
  
 _**During Webcontrol installation ALL DATA inside mini-PC will be overwritten!**_  
   
