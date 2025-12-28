@@ -7,8 +7,8 @@ Get yourself a USB drive with capacity **over 2Gb** and format it in **FAT32** (
   
    <img width="176" height="240" alt="usb_root" src="https://github.com/user-attachments/assets/9d4a2a6d-d399-4e7d-80be-dc24f4f3dc75" />
   
-**IMPORTANT!**  
-Below instructions apply to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section. If you use another models automatic installation procedure WILL FAIL!
+**IMPORTANT NOTICE!**  
+Below instructions and screenshots applies to the supported mini-PC models (**Beelink T4 Pro** and **Beelink T5**). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section. If you use another models automatic installation procedure WILL FAIL!
 
 
 
