@@ -1,6 +1,6 @@
-<p align="center">
+
 <img width="150" height="150"  src="https://github.com/user-attachments/assets/de410b81-bd9a-4497-922d-83acac78d8c1"/>
-</p>
+
 **Welcome to the Webcontrol Wiki!**  
   
 Here you'll find information about Webcontrol, its [interface](https://github.com/stadid/webcontrol/wiki/Interface-description-and-screenshots) and [hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements), and how you can [install](https://github.com/stadid/webcontrol/wiki/Installation-procedure) and use it. 
