@@ -1,6 +1,6 @@
 **Welcome to the Webcontrol Wiki!**  
   
-Here you'll find information about Webcontrol, its [interface](https://github.com/stadid/webcontrol/wiki/Interface-description-and-screenshots) and [hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements), and how you can [install](https://github.com/stadid/webcontrol/wiki/Installation-procedure) and use it. 
+Here you'll find information about Webcontrol, its [interface](https://github.com/stadid/webcontrol/wiki/Interface-description-and-screenshots) and [hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements), how to [install](https://github.com/stadid/webcontrol/wiki/Installation-procedure) and use it. 
 
 _Let's start with the basics. If you are reading this text, it could be assumed you are interested in the remote control of the Vaillant heating systems and you have at least some knowledge on the subject._ 
   
