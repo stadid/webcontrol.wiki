@@ -1,4 +1,4 @@
-1. **Download installation USB zip archive.**  
+1. **Download installation USB zip archive**  
 Go to https://github.com/stadid/webcontrol/releases and choose most up to date **installation USB zip archive** version (do not mix with update zip versions!). Once downloaded it's recommended to verify SHA checksum to ensure file integrity.  
   
 
@@ -16,5 +16,6 @@ Please keep in mind that even with supported hardware screenshots below could di
  
   
   
-3. **Boot Mini-PC with installation USB** Connect Mini-PC to the monitor/TV and keyboard. Insert installation USB you prepared above and press power button, after that press **F7** key. Boot menu should appear. In the boot menu select you flash drive (depending on your drive this string could look completely different than on the screenshot below).
+3. **Boot Mini-PC with installation USB**  
+Connect Mini-PC to the monitor/TV and keyboard. Insert installation USB you prepared above and press power button, after that press **F7** key. Boot menu should appear. In the boot menu select you flash drive (depending on your drive this string could look completely different than on the screenshot below).
 
