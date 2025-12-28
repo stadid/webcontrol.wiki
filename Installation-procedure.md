@@ -31,7 +31,7 @@ After Mini-PC boots from usb, Clonezilla menu appears with automatic install ent
 
 
 5. **Finalizing installation**  
-Wait until you'll be prompted to reboot / power off / Enter command prompt. If you receive any errors it's probably due to corrupted download or bad USB flash drive. Just start from beginning with newly downloaded zip file and USB drive.  
+Wait until you'll be prompted to reboot / power off / Enter command prompt. If you receive any errors during installation it could be caused by corrupted download file or bad USB flash drive. Try to start Just start from beginning with newly downloaded zip file and USB drive.  
   
  
     <img src="https://github.com/user-attachments/assets/ab9e9615-c9c3-424d-b14c-d736b40900f6"/>
