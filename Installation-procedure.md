@@ -3,4 +3,14 @@ Go to https://github.com/stadid/webcontrol/releases and choose most up to date i
   
 
 2. **Prepare installation USB drive**  
-Get yourself USB drive with capacity **over 2Gb** and format it in **FAT32** (put any volume label you like). Extract contents of the downloaded zip archive to the root of the USB drive.
+Get yourself a USB drive with capacity **over 2Gb** and format it in **FAT32** (put any volume label you like). Extract contents of the downloaded zip archive **to the root of the USB drive**. After you perform the above operations root of your installation USB should look like on the screenshot below.  
+  
+   <img width="176" height="240" alt="usb_root" src="https://github.com/user-attachments/assets/9d4a2a6d-d399-4e7d-80be-dc24f4f3dc75" />
+  
+**IMPORTANT!**  
+Below instructions apply to the supported mini-PC models (Beelink T4Pro and Beelink T5). See [Hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements) section.
+If you use another models automatic installation procedure 
+
+
+
+3. 
