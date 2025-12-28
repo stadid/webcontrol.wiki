@@ -1,3 +1,5 @@
+![webcontrol_wiki](https://github.com/user-attachments/assets/ee6f2412-ba36-4bf1-b9bf-2aaa67f551fb)
+
 **Welcome to the Webcontrol Wiki!**  
   
 Here you'll find information about Webcontrol, its [interface](https://github.com/stadid/webcontrol/wiki/Interface-description-and-screenshots) and [hardware requirements](https://github.com/stadid/webcontrol/wiki/Hardware-requirements), how to [install](https://github.com/stadid/webcontrol/wiki/Installation-procedure) and use it. 
