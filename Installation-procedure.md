@@ -20,3 +20,5 @@ Below instructions and screenshots applies ONLY to the supported mini-PC models 
 Connect Mini-PC to the monitor/TV and keyboard. Insert installation USB you prepared above and press power button, after that press **F7** key. Boot menu should appear. In the boot menu select you flash drive (depending on your drive this string could look completely different than on the screenshot below).
  <img width="354" height="123" alt="f7_button" src="https://github.com/user-attachments/assets/051ab2c1-4a9c-425d-8891-4557ba751d3e" />
 
+![boot_menu](https://github.com/user-attachments/assets/55189056-85b6-47bf-b803-b3eeeed98057)
+
