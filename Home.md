@@ -20,10 +20,10 @@ _If we oversimplify things, **there are two choices available:**_
 * **various [ebusd](https://github.com/john30/ebusd) integrations** (MQTT, Home Assistant, FHEM, Domoticz to name a few). Those integrations allows experienced users to manage their systems by directly reading and writing various system parameters. **Not comfortable for average user**, as it requires deep knowledge on how Vaillant systems work, how to configure ebusd and several other technically extensive skills.   
 
 
-**Now you can try a new solution - Webcontrol.**  
+_**Now you can try a new solution - Webcontrol.**_  
   
 Webcontrol is easy to use self-hosted standalone solution built on top of ebusd to replace Vaillant remote control system (Internet gateway + MultiMATIC, SensoAPP, MyVaillant, etc.). 
   
 _Webcontrol positions itself somewhere in the middle of the above two solutions, as it tries to simplify as much as possible installation and setup procedures, trying to provide to the end user comprehensive friendly interface.  
-Webcontrol does not require from user any knowledge of ebusd or how to configure devices connected to ebus. It features automatic installation (on the supported hardware) and the whole setup process is as simple as setting several checkboxes. **It is completely independent solution which could work even without internet connection.**_  
+Webcontrol does not require from user any knowledge of ebusd or how to configure devices connected to ebus. It features automatic installation (on the supported hardware) and the whole setup process is as simple as setting several checkboxes._  
   
