@@ -2,7 +2,7 @@
 
 ***
 
-_**Please carefully read [Features / Drawbacks list](https://github.com/stadid/webcontrol/) in order to clearly understand what Webcontrol can do and what is not possible.**_
+_**In addition to WiKi please carefully read [Features / Drawbacks list](https://github.com/stadid/webcontrol/) in order to clearly understand what Webcontrol can do and what is not possible.**_
 
 ***
 
