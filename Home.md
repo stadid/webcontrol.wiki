@@ -13,7 +13,7 @@ Here you'll find information about Webcontrol, its [interface](https://github.co
 _Let's start with the basics. If you are reading this page, it could be assumed you are interested in the remote control of the Vaillant heating systems and you have at least some knowledge on the subject._ 
   
  
-_If we oversimplify things, **there are two choices available:**_
+_If we oversimplify things, **there are two major choices available:**_
  
 * **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
 
