@@ -17,7 +17,7 @@ _If we oversimplify things, **there are two major choices available:**_
  
 * **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud-based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
 
-* **various [ebusd](https://github.com/john30/ebusd) integrations** (MQTT, Home Assistant, FHEM, Domoticz to name a few). Those integrations allow experienced users to manage their systems by directly reading and writing various system parameters. **Not comfortable for the average user**, as it requires deep knowledge of Vaillant systems, how to configure ebusd and several other technically extensive skills.   
+* **various [ebusd](https://github.com/john30/ebusd) integrations** (MQTT, Home Assistant, FHEM, Domoticz to name a few). These integrations allow experienced users to manage their systems by directly reading and writing various system parameters. **Not comfortable for the average user**, as it requires deep knowledge of Vaillant systems, how to configure ebusd and several other technically extensive skills.   
 
 
 _**Now you can try a new solution - Webcontrol.**_  
