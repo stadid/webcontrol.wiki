@@ -2,7 +2,7 @@
 
 ***
 
-_**In addition to Wiki please carefully read [Features / Drawbacks list](https://github.com/stadid/webcontrol/).**_
+_**In addition to Wiki please carefully read [Features / Limitations list](https://github.com/stadid/webcontrol/).**_
 
 ***
 
