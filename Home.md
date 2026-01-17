@@ -20,13 +20,15 @@ _In simplified terms, there are **two primary options available:**_
  
 * **Manufacturer Solution** – This includes the Vaillant internet gateway (VR9XX series) and a dedicated mobile application on your phone/tablet. It is a **cloud-based** solution, easy to set up, and provides sufficient functionality for system management. This option **requires minimal technical knowledge from the user**.  
 
-* **various [ebusd](https://github.com/john30/ebusd) integrations** (MQTT, Home Assistant, FHEM, Domoticz to name a few). These integrations allow experienced users to manage their systems by directly reading and writing various system parameters. **Not comfortable for the average user**, as it requires deep knowledge of Vaillant systems, how to configure ebusd and several other technically extensive skills.   
+* **[Ebusd](https://github.com/john30/ebusd) Integrations** – such as MQTT, Home Assistant, FHEM, and Domoticz enable experienced users to manage their systems by directly reading and writing system parameters. These are **not suitable for the average user**, as they require in-depth knowledge of Vaillant systems, ebusd configuration, and other advanced technical skills.
 
 
-_**Now you can try a new solution - Webcontrol.**_  
+_**Introducing Webcontrol**_  
   
-Webcontrol is an easy to use self-hosted standalone solution built on top of ebusd to replace Vaillant remote control system (Internet gateway + MultiMATIC, SensoAPP, MyVaillant, etc.). 
+Webcontrol is a new, easy-to-use self-hosted standalone solution built on ebusd, designed to replace the Vaillant remote control ecosystem (including the Internet Gateway, MultiMATIC, SensoAPP, MyVaillant, etc.). 
   
-_Webcontrol positions itself somewhere in the middle of the above two solutions, as it tries to simplify as much as possible installation and setup procedures, trying to provide to the end user a comprehensive friendly interface.  
-Webcontrol do not require any knowledge of ebusd from the user. It features automatic installation (on the supported hardware) and the whole setup process is as simple as setting several checkboxes._  
+_Positioned between the two options above, Webcontrol simplifies installation and setup as much as possible while delivering a comprehensive, user-friendly interface.  
+  
+No prior knowledge of ebusd is required. Webcontrol features automated installation (on supported hardware), and the entire setup process is streamlined to involve only a few checkbox selections.
+_  
   
