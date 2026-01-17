@@ -18,7 +18,7 @@ If you are reading this, you are likely interested in remotely controlling Vaill
  
 _In simplified terms, there are **two primary options available:**_
  
-* **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud-based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
+* **Manufacturer Solution** – This includes the Vaillant internet gateway (VR9XX series) and a dedicated mobile application on your phone/tablet. It is a **cloud-based** solution, easy to set up, and provides sufficient functionality for system management. This option **requires minimal technical knowledge from the user**.  
 
 * **various [ebusd](https://github.com/john30/ebusd) integrations** (MQTT, Home Assistant, FHEM, Domoticz to name a few). These integrations allow experienced users to manage their systems by directly reading and writing various system parameters. **Not comfortable for the average user**, as it requires deep knowledge of Vaillant systems, how to configure ebusd and several other technically extensive skills.   
 
