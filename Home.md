@@ -2,18 +2,21 @@
 
 ***
 
-_**In addition to Wiki please carefully read [Features / Limitations list](https://github.com/stadid/webcontrol/).**_
+_**Before proceeding, please ensure you also consult the detailed [Features and Limitations list](https://github.com/stadid/webcontrol/).**_
 
 ***
 
 **Welcome to the Webcontrol Wiki!**  
   
-Here you'll find information about Webcontrol, its [interface](https://github.com/stadid/webcontrol/wiki/1.-Interface-description-and-screenshots) and [hardware requirements](https://github.com/stadid/webcontrol/wiki/2.-Hardware-requirements), how to [install](https://github.com/stadid/webcontrol/wiki/4.-Installation-procedure) and [setup](https://github.com/stadid/webcontrol/wiki/5.-Connecting-to-the-heating-system-and-initial-setup) it. 
 
-_Let's start with the basics. If you are reading this, you’re likely interested in the remote control of the Vaillant heating systems and have some related knowledge._ 
+This documentation provides comprehensive information about Webcontrol, including its [interface](https://github.com/stadid/webcontrol/wiki/1.-Interface-description-and-screenshots), [hardware requirements](https://github.com/stadid/webcontrol/wiki/2.-Hardware-requirements), [installation](https://github.com/stadid/webcontrol/wiki/4.-Installation-procedure), and [setup](https://github.com/stadid/webcontrol/wiki/5.-Connecting-to-the-heating-system-and-initial-setup) procedures.   
+
+  
+_**Introduction**  
+If you are reading this, you are likely interested in remotely controlling Vaillant heating systems and possess some related background knowledge._ 
   
  
-_If we oversimplify things, **there are two major choices available:**_
+_In simplified terms, there are **two primary options available:**_
  
 * **manufacturer solution** which includes Vaillant internet gateway (VR9XX series) and mobile app to be installed on your phone/tablet. **Cloud-based solution**, easy to setup, providing sufficient functionality to manage your system. **Requires minimum knowledge level from the user.** 
 
