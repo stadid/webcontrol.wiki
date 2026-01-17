@@ -27,8 +27,7 @@ _**Introducing Webcontrol**_
   
 Webcontrol is a new, easy-to-use self-hosted standalone solution built on ebusd, designed to replace the Vaillant remote control ecosystem (including the Internet Gateway, MultiMATIC, SensoAPP, MyVaillant, etc.). 
   
-_Positioned between the two options above, Webcontrol simplifies installation and setup as much as possible while delivering a comprehensive, user-friendly interface.  
+_Positioned between the two options above, Webcontrol simplifies installation and setup as much as possible while delivering a comprehensive, user-friendly interface._  
   
-No prior knowledge of ebusd is required. Webcontrol features automated installation (on supported hardware), and the entire setup process is streamlined to involve only a few checkbox selections.
-_  
+_No prior knowledge of ebusd is required. Webcontrol features automated installation (on supported hardware), and the entire setup process is streamlined to involve only a few checkbox selections._  
   
