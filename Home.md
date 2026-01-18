@@ -9,7 +9,7 @@ _**Before proceeding, please ensure you also consult the detailed [Features and 
 **Welcome to the Webcontrol Wiki!**  
   
 
-This documentation provides comprehensive information about Webcontrol, including its [interface](https://github.com/stadid/webcontrol/wiki/1.-Interface-description-and-screenshots), [hardware requirements](https://github.com/stadid/webcontrol/wiki/2.-Hardware-requirements), [installation](https://github.com/stadid/webcontrol/wiki/4.-Installation-procedure), and [setup](https://github.com/stadid/webcontrol/wiki/5.-Connecting-to-the-heating-system-and-initial-setup) procedures.   
+This documentation provides comprehensive information about Webcontrol, including its [interface](https://github.com/stadid/webcontrol/wiki/1.-Interface-Description-and-Screenshots), [hardware requirements](https://github.com/stadid/webcontrol/wiki/2.-Hardware-Requirements), [installation](https://github.com/stadid/webcontrol/wiki/4.-Installation-Procedure), and [setup](https://github.com/stadid/webcontrol/wiki/5.-Connecting-to-the-Heating-System-and-Initial-Setup) procedures.   
 
   
 _**Introduction**  
