@@ -6,6 +6,11 @@ _**Before proceeding, please ensure you also consult the detailed [Features and 
 
 ***
 
+### Architecture & Transparency Note
+Webcontrol is distributed as a pre-built OS/VM appliance (`ebusd` + Perl web backend). All `ebusd` configuration files and selected web scripts are plain-text and user-auditable, while core controller-logic Perl modules are protected. The system has **no pre-configured external servers, cloud dependencies, or telemetry** — root credentials are included with the VM archive so you can inspect the OS, audit network traffic, and verify everything locally before connecting it to your heating bus.
+
+***
+
 **Welcome to the Webcontrol Wiki!**  
   
 
